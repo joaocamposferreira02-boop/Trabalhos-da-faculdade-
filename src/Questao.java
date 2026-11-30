@@ -1,3 +1,4 @@
+
 public class Questao {
 
     private String pergunta;
@@ -5,31 +6,33 @@ public class Questao {
     private String alternativaB;
     private String alternativaC;
     private String alternativaD;
+    private String alternativaE;
     private char respostaCorreta;
 
-    public Questao(String pergunta, String alternativaA, String alternativaB, String alternativaC, String alternativaD, char respostaCorreta) {
+    public Questao(String pergunta, String alternativaA,
+                   String alternativaB, String alternativaC,
+                   String alternativaD, String alternativaE,
+                   char respostaCorreta) {
+
         this.pergunta = pergunta;
         this.alternativaA = alternativaA;
         this.alternativaB = alternativaB;
         this.alternativaC = alternativaC;
         this.alternativaD = alternativaD;
-        this.respostaCorreta = respostaCorreta;
+        this.alternativaE = alternativaE;
+        this.respostaCorreta = Character.toUpperCase(respostaCorreta);
     }
 
-    public void exibirQuestao () {
+    public void exibirQuestao() {
         System.out.println(pergunta);
         System.out.println("A) " + alternativaA);
         System.out.println("B) " + alternativaB);
         System.out.println("C) " + alternativaC);
         System.out.println("D) " + alternativaD);
+        System.out.println("E) " + alternativaE);
     }
 
-    public boolean verificarRespostaCorreta( char resposta) {
-        if ( resposta == respostaCorreta) {
-            return true;
-        } else {
-            return false;
-        }
-
+    public boolean verificarRespostaCorreta(char resposta) {
+        return Character.toUpperCase(resposta) == respostaCorreta;
     }
 }
