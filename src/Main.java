@@ -1,4 +1,3 @@
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
@@ -9,14 +8,12 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        Cabecalho cabecalho = new Cabecalho(
-                "UNIFAN - Centro Universitário Alfredo Nasser",
-                "João Campos Ferreira",
-                "Brenno Pimenta da Costa",
-                "Futebol"
-        );
-
-        cabecalho.exibirCabecalho();
+        System.out.println("==========================================");
+        System.out.println("UNIFAN - Centro Universitário Alfredo Nasser");
+        System.out.println("Aluno: João Campos Ferreira");
+        System.out.println("Professor: Brenno Pimenta da Costa");
+        System.out.println("Tema: Futebol");
+        System.out.println("==========================================");
 
         List<Questao> questoes = new ArrayList<>();
 
